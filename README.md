@@ -4,7 +4,6 @@
 
 Building practical applications at the intersection of software engineering, artificial intelligence, and modern web technologies.
 
-[![Live GitPulse Explorer](https://img.shields.io/badge/🚀_Explore-GitPulse_Profile_Explorer-2563eb?style=for-the-badge)](https://rohitvaddepalli.github.io/github-profile-explorer/?user=rohitvaddepalli)
 [![GitHub Followers](https://img.shields.io/github/followers/rohitvaddepalli?style=for-the-badge&logo=github&label=Followers)](https://github.com/rohitvaddepalli)
 [![Profile Views](https://komarev.com/ghpvc/?username=rohitvaddepalli&style=for-the-badge&color=blueviolet)](https://github.com/rohitvaddepalli)
 
