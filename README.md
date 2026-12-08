@@ -6,6 +6,9 @@ Building practical applications at the intersection of software engineering, art
 
 [![GitHub Followers](https://img.shields.io/github/followers/rohitvaddepalli?style=for-the-badge&logo=github&label=Followers)](https://github.com/rohitvaddepalli)
 [![Profile Views](https://komarev.com/ghpvc/?username=rohitvaddepalli&style=for-the-badge&color=blueviolet)](https://github.com/rohitvaddepalli)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://naga-rohit-portfolio.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rohitvaddepalli)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rohitvaddepalli/)
 
 ---
 
@@ -101,6 +104,7 @@ Explore my GitHub profile through my custom-built **GitPulse Explorer**.
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rohitvaddepalli)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rohitvaddepalli/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://naga-rohit-portfolio.vercel.app/)
 
 ---
 
